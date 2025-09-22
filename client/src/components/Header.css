@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+.nav-btn {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #0070f3;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login {
+  background-color: #fff;
+  color: #0070f3;
+}
+.signup {
+  background-color: #0070f3;
+  color: #fff;
+}
